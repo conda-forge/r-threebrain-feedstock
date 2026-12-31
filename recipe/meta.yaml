@@ -3,7 +3,7 @@
 
 package:
   name: r-threebrain
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7a2e2c21223f30c81b0c0e6da2d0ac104200c84412e27bc75b386f03d15f7484
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
